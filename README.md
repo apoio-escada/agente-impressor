@@ -9,6 +9,7 @@ Fica oculto em `C:\AgentePichilau`, inicia com o Windows e se atualiza sozinho p
   - `POST /imprimir` `{ html | pdf | png (base64), impressora, formato: "80mm" | "A4", alturaMm, titulo, app, copias }`
   - `POST /teste` `{ impressora }` → imprime uma página de teste
   - `POST /renomear` `{ nome }` → troca o nome do agente (no Comanda o nome antigo vira apelido do novo)
+- **Banho** (servidor do posto): `POST /ligar {app:"BANHO", url, token}` (o painel/totem faz sozinho). O agente informa as impressoras ao Banho e imprime o que for mandado para ele, na impressora escolhida. Assim o totem de qualquer computador usa as impressoras de todos.
 - **Fila do Comanda** (opcional): com `servidor`, `chave` e `posto` no `config.json` (instalador do Comanda), atende também as impressões enviadas pelo servidor do Comanda.
 
 ## Instalar
